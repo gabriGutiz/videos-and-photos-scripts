@@ -3,7 +3,7 @@
 set -e
 
 echo "Installing Python dependencies..."
-pip install Pillow piexif
+pip install -r requirements.txt
 
 echo ""
 echo "Checking for ffmpeg (optional, for better video metadata support)..."
