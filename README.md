@@ -10,6 +10,7 @@ A collection of personal scripts for organizing and manipulating photos and vide
 | `change_dates.py` | Adjusts the date/time of photos and videos when the camera clock was wrong. |
 | `download_youtube.py` | Downloads one YouTube video as a merged MP4 using `yt-dlp`. |
 | `cut_video.py` | Extracts a section of a video using FFmpeg. |
+| `create_black_video.py` | Creates a 20-minute black video with silent audio using FFmpeg. |
 
 ## Setup
 
