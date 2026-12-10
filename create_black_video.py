@@ -15,7 +15,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-
 DURATION_SECONDS = 20 * 60
 
 

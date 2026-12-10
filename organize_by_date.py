@@ -32,7 +32,12 @@ from pathlib import Path
 from PIL import Image
 from PIL.ExifTags import TAGS
 
-from common import ALL_EXTENSIONS, VID_EXTENSIONS, get_date_from_file, get_date_from_video
+from common import (
+    ALL_EXTENSIONS,
+    VID_EXTENSIONS,
+    get_date_from_file,
+    get_date_from_video,
+)
 
 
 def get_date_from_exif(file_path):
